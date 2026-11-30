@@ -131,7 +131,7 @@ final class ResetDatabaseCommandTest extends TestCase
         );
         $command->setName('oe:database:reset');
         $application = new Application();
-        $application->add($command);
+        $application->addCommand($command);
 
         return $application->find('oe:database:reset');
     }
