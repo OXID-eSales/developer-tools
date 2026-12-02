@@ -2,6 +2,9 @@
 
 ## v2.8.0 - Unreleased
 
+### Changed
+- `oe:theme:activate` console command is provided by the shop
+
 ### Removed
 - PHP v8.3 support
 
